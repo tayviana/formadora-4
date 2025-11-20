@@ -1,0 +1,14 @@
+{
+  "name": "Formadora — Cidadania Digital",
+  "short_name": "Formadora",
+  "start_url": "index.html",
+  "display": "standalone",
+  "description": "App educativo sobre cidadania digital, proteção de dados e inclusão.",
+  "icons": [
+    {
+      "src": "images/icon.png",
+      "sizes": "160x160",
+      "type": "image/png"
+    }
+  ]
+}

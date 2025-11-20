@@ -1,0 +1,16 @@
+{
+  "name": "formadora-cordova-sample",
+  "version": "1.0.0",
+  "description": "Exemplo de app Cordova para Avaliação Formadora 4",
+  "scripts": {
+    "start": "serve www"
+  },
+  "devDependencies": {
+    "cordova-browser": "^7.0.0"
+  },
+  "cordova": {
+    "platforms": [
+      "browser"
+    ]
+  }
+}

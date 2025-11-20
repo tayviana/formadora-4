@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Formadora - Cidadania Digital</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.4;
+      background: #FFFFFF;
+      color: #222;
+      padding: 1rem;
+    }
+
+    header {
+      margin-bottom: 1rem;
+      padding: 1rem;
+      border-radius: 12px;
+      background: #F1ECFF; /* lilás suave */
+    }
+
+    .hero {
+      border-radius: 12px;
+      padding: 1rem;
+      background: #F1ECFF; /* lilás suave */
+      margin-bottom: 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 0.9rem;
+      border-radius: 10px;
+      text-decoration: none;
+      background: #6A4FF7; /* roxo tech */
+      color: white;
+      margin-right: 0.5rem;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #5638e7;
+    }
+
+    footer {
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: #333;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+  <header aria-label="Cabeçalho do aplicativo">
+    <h1 id="appTitle">Formadora — Cidadania Digital</h1>
+    <p id="appDesc">
+      App educativo para conscientizar sobre proteção de dados, privacidade e LGPD.
+    </p>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="appTitle">
+      <h2>Bem-vindo!</h2>
+      <p>
+        Este aplicativo apresenta práticas de cidadania digital e responsabilidade social
+        no uso da tecnologia e proteção de dados.
+      </p>
+
+      <img src="images/imagens-lgpd.png"
+     alt="Imagem ilustrativa sobre LGPD"
+     style="width: 100%; max-width: 360px; border-radius: 12px; display: block; margin: 1rem auto;" />
+
+
+      <p>
+        <a href="content.html" class="btn" role="button">Ver conteúdo</a>
+        <a href="about.html" class="btn" role="button">Sobre / Ajuda</a>
+      </p>
+    </section>
+
+    <section aria-labelledby="multimediaTitle">
+      <h3 id="multimediaTitle">Audiovisual de conscientização</h3>
+      <p>Ouça uma mensagem educativa sobre proteção de dados:</p>
+
+      <audio controls>
+       <source src="audio/audio-lgpd.ogg" type="audio/ogg">
+
+        Seu navegador não suporta reprodução de áudio.
+      </audio>
+    </section>
+  </main>
+
+  <footer>
+    Mensagem final disponível ao concluir o quiz — pratique cidadania digital!
+  </footer>
+</body>
+</html>
